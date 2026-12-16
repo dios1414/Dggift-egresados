@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#170d19">
+  <title>DG GIFT | Regalo de egresados</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">DG</span><span>DG <b>GIFT</b><small>UN REGALO PARA TU EGRESO</small></span></a><a class="top-link" href="#crear">Crear regalo <span>↗</span></a></header>
+  <main>
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">UN LOGRO QUE MERECE SER CELEBRADO</p><h1>Celebrá tu egreso<br>con un regalo <em>inolvidable.</em></h1><p class="intro">Un recorrido por tus recuerdos, mensajes de mamá y papá, y un video final para celebrar todo lo que lograste.</p><a class="primary-btn" href="#crear">Crear mi regalo <span>→</span></a></div><div class="hero-art" aria-label="Vista ilustrativa de un regalo digital"><div class="glow"></div><div class="photo-card"><div class="photo-placeholder">♡</div><span>Una egresada especial</span><small>PARA ALGUIEN ÚNICO</small></div><div class="floating-note">¡Lo lograste! 🎓</div></div></section>
+    <section class="features">
+      <article><span>▧</span><h3>Galería de recuerdos</h3><p>Fotos que se pueden ampliar para revivir cada momento.</p></article>
+      <article><span>♫</span><h3>Mensajes de mamá y papá</h3><p>Dos audios especiales para escuchar.</p></article>
+      <article><span>✉</span><h3>Video final</h3><p>Un último recuerdo para cerrar la sorpresa.</p></article>
+      <article><span>♡</span><h3>Carga de energía</h3><p>Tocá el birrete para desbloquear el regalo.</p></article>
+    </section>
+    <section class="builder" id="crear"><div class="section-heading"><p class="eyebrow">EMPEZÁ POR ACÁ</p><h2>Creá tu regalo</h2><p>Completá los datos, agregá tus recuerdos y mirá la vista previa. Después descargá tu regalo listo para compartir.</p></div>
+      <div class="builder-grid">
+        <form id="giftForm" class="editor">
+          <label>Nombre de tu hija<input id="recipient" maxlength="60" placeholder="Ej. Tamy" value="Mi egresada"></label>
+          
+          <fieldset class="theme-picker"><legend>Regalo de egresados</legend><div class="theme-options">
+            <label class="theme-option"><input type="radio" name="theme" value="romantic" checked><span class="theme-swatch romantic-swatch">♡</span><b>Romántico</b><small>Rosas y corazones</small></label>
+            <label class="theme-option"><input type="radio" name="theme" value="birthday"><span class="theme-swatch birthday-swatch">🎉</span><b>Cumpleaños</b><small>Color y alegría</small></label>
+            <label class="theme-option"><input type="radio" name="theme" value="anniversary"><span class="theme-swatch anniversary-swatch">✦</span><b>Aniversario</b><small>Elegante y especial</small></label>
+            <label class="theme-option"><input type="radio" name="theme" value="friendship"><span class="theme-swatch friendship-swatch">☀</span><b>Amistad</b><small>Fresco y divertido</small></label>
+            <label class="theme-option"><input type="radio" name="theme" value="elegant"><span class="theme-swatch elegant-swatch">❖</span><b>Elegante</b><small>Minimalista premium</small></label>
+          </div></fieldset>
+          <label>Título del regalo<input id="title" maxlength="90" placeholder="Ej. Nuestra historia" value="¡Lo lograste!"></label>
+          <label>Tu mensaje<textarea id="message" rows="5" maxlength="1800" placeholder="Escribí algo lindo...">Estamos muy orgullosos de vos. Hoy termina una etapa hermosa y comienza un camino lleno de sueños. ¡Te amamos!</textarea></label>
+          <label>Fotos de estos años (hasta 20)<input id="photos" type="file" accept="image/*" multiple></label><p class="hint" id="photoCount">0 de 20 fotos seleccionadas. Usá fotos de hasta 5 MB cada una.</p>
+          <div class="field-group"><label>🎙️ Audio de papá<input id="dadAudio" type="file" accept="audio/*"></label><p class="hint" id="dadAudioStatus">Subí tu mensaje de voz (hasta 12 MB).</p><label>🎙️ Audio de mamá<input id="momAudio" type="file" accept="audio/*"></label><p class="hint" id="momAudioStatus">Subí el mensaje de mamá (hasta 12 MB).</p></div><div class="field-group"><label>🎬 Video final de egresados<input id="finalVideo" type="file" accept="video/*"></label><p class="hint" id="videoStatus">Subí un video MP4 cortito (hasta 25 MB) para cerrar el regalo.</p></div>
+          
+          <label>Mensaje final de mamá y papá<textarea id="surprise" rows="3" maxlength="700">Nunca dejes de soñar. Vamos a estar siempre acompañándote. ¡Felicitaciones, egresada!</textarea></label>
+          <label>Firma<input id="signature" maxlength="80" placeholder="Ej. Mamá y papá" value="Con todo nuestro amor, mamá y papá"></label>
+          <button class="primary-btn full" type="submit">Actualizar vista previa <span>→</span></button>
+        </form>
+        <aside class="preview-wrap"><div class="preview-label">VISTA PREVIA</div><div class="gift-preview theme-graduation" id="preview"><div class="preview-heart">🎓</div><p class="preview-kicker" id="pOccasion">UN LOGRO PARA TODA LA VIDA</p><h3 id="pTitle">¡Lo lograste!</h3><p class="to">Para <b id="pRecipient">Mi egresada</b></p><div class="preview-photos" id="photoPreview"><span>♡</span><span>♡</span><span>♡</span></div><p class="preview-message" id="pMessage">Estamos muy orgullosos de vos. Hoy termina una etapa hermosa y comienza un camino lleno de sueños. ¡Te amamos!</p><p class="preview-date" id="pDate">Estamos muy orgullosos de vos.</p><button type="button" class="envelope" id="openSurprise">💌 Ver mensaje final</button><p class="surprise-text" id="pSurprise" hidden>Nunca dejes de soñar. ¡Te amamos!</p><small class="preview-footer">HECHO CON AMOR · MAMÁ Y PAPÁ</small></div><button type="button" id="downloadGift" class="secondary-btn full">Descargar mi regalo HTML</button><p class="hint">Primero descargá el regalo y publicalo en Cloudflare. Después pegá acá el enlace público para crear el QR.</p>
+          <div class="qr-panel">
+            <h3>Crear código QR</h3>
+            <label>Enlace público de tu regalo<input id="publicUrl" type="url" placeholder="https://tu-regalo.pages.dev/" inputmode="url"></label>
+            <button type="button" id="makeQr" class="secondary-btn full">Generar QR</button>
+            <div id="qrOutput" class="qr-output" aria-live="polite"></div>
+            <button type="button" id="downloadQr" class="secondary-btn full" disabled>Descargar QR</button>
+          </div></aside>
+      </div>
+    </section>
+  </main><footer><span class="brand-mark">DG</span><p>DG GIFT · ¡FELICITACIONES, EGRESADA!</p></footer><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="app.js"></script>
+</body></html>
